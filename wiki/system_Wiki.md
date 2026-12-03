@@ -7,7 +7,7 @@ SigmaOS-system is the base system orchestration, process supervision, and resour
 - **Single Responsibility**: System orchestration and process supervision — a single well-defined purpose of managing SigmaOS processes, resources, and their lifecycle across the component fleet
 - **Abstraction**: Clear abstraction over the component's APIs and functionality, hiding kernel interaction details from upper-layer components and providing a uniform API for process and resource management
 - **Fail-Fast on Initialization Errors**: Fail-fast principle for initialization errors — the system component panics immediately rather than continuing in an inconsistent state, following Linux kernel philosophy and Omarchy sovereign design
-- **Deterministic Setup**: Deterministic initialization and configuration — the system startup process is reproducible and predictable, reflecting Arch Linux's KISS principle and SigmaOS's goal-based architecture
+- **Deterministic Setup**: Deterministic initialization and configuration — the system startup process is reproducible and predictable, reflecting SigmaOS's KISS principle and SigmaOS's goal-based architecture
 - **Clear Abstraction Over APIs**: Well-defined, clear system management APIs that are stable and versioned, enabling component compatibility across SigmaOS releases
 - **Composition over Inheritance for Extensions**: Use composition patterns for system extensions and plugins rather than class inheritance, following SigmaOS modular architecture principles
 
@@ -15,8 +15,8 @@ SigmaOS-system is the base system orchestration, process supervision, and resour
 SigmaOS-system follows a system-supervision architecture structured as follows:
 
 ### Core Subsystems
-- **Process Supervisor**: Monitors and manages SigmaOS processes, ensuring they run within expected parameters and restarting failed processes, inspired by Linux init system philosophy and Omarchy sovereign supervision
-- **Resource Manager**: Allocates and tracks system resources (memory, CPU time, file descriptors) across all SigmaOS components, drawing from Linux cgroup philosophy and Arch Linux resource management
+- **Process Supervisor**: Monitors and manages SigmaOS processes, ensuring they run within expected parameters and restarting failed processes, SigmaOS-native component
+- **Resource Manager**: Allocates and tracks system resources (memory, CPU time, file descriptors) across all SigmaOS components, drawing from Linux cgroup philosophy and SigmaOS resource management
 - **Service Coordinator**: Coordinates startup and shutdown of system services in proper dependency order, following Linux systemd dependency-injection philosophy
 - **Configuration Manager**: Manages system configuration, providing default values and override mechanisms for all SigmaOS subsystems
 - **Kernel Interface**: Communicates with SigmaOS-sigma-kernel through system calls and shared memory, providing process management, memory allocation, and interrupt services
