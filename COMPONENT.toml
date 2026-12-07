@@ -14,3 +14,9 @@ depends_on = ["SigmaOS-kernel"]
 status = "Implemented"
 test_evidence = "cargo test --release green in CI"
 next_milestone = "Continue monolith module extraction into dedicated component repos"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-init"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-init. Repo archived (reversible via unarchive)."
