@@ -56,14 +56,17 @@ impl Component for SystemComponent {
 
     fn initialize(&mut self) -> error::Result<()> {
         self.service.start()?;
-        self.orchestrator.transition(orchestrator::SystemState::Running);
+        self.orchestrator
+            .transition(orchestrator::SystemState::Running);
         Ok(())
     }
 
     fn shutdown(&mut self) -> error::Result<()> {
-        self.orchestrator.transition(orchestrator::SystemState::ShuttingDown);
+        self.orchestrator
+            .transition(orchestrator::SystemState::ShuttingDown);
         self.service.stop()?;
-        self.orchestrator.transition(orchestrator::SystemState::Halted);
+        self.orchestrator
+            .transition(orchestrator::SystemState::Halted);
         Ok(())
     }
 
@@ -71,7 +74,9 @@ impl Component for SystemComponent {
         if self.service.is_running() {
             Ok(())
         } else {
-            Err(error::ComponentError::Service("system service not running".to_string()))
+            Err(error::ComponentError::Service(
+                "system service not running".to_string(),
+            ))
         }
     }
 }

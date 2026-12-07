@@ -1,4 +1,4 @@
-use sigmaos_system::{Config, SystemComponent, Component};
+use sigmaos_system::{Component, Config, SystemComponent};
 
 fn main() {
     env_logger::init();
