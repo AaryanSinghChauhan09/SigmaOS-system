@@ -187,12 +187,13 @@ source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-component-core#2bc
 [[package]]
 name = "sigmaos-runtime-support"
 version = "0.1.0"
-source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-runtime-support#31334c373fbc3a7e9a0ac9326a27620b42743d8c"
+source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-runtime-support#090b846456d3133eeebaadf9b01f1d5f5afb7d36"
 dependencies = [
  "anyhow",
  "log",
  "serde",
  "thiserror",
+ "toml",
 ]
 
 [[package]]
