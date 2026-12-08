@@ -107,9 +107,8 @@ fn main() -> ExitCode {
             match rest.get(1).map(String::as_str) {
                 Some("save") => {
                     for f in &rest[2..] {
-                        match f.as_str() {
-                            "--no-enabled" => cfg.enabled = false,
-                            _ => {}
+                        if f == "--no-enabled" {
+                            cfg.enabled = false;
                         }
                     }
                     if let Some(v) = rest
