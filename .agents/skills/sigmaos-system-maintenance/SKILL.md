@@ -1,6 +1,6 @@
 ---
 name: sigmaos-system-maintenance
-description: Maintain SigmaOS-system (system): Base system orchestration, process supervision, and resource management
+description: "Maintain SigmaOS-system (system): Base system orchestration, process supervision, and resource management"
 ---
 
 # SigmaOS-system Maintenance & Parity Skill
