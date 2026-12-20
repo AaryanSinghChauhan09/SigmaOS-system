@@ -20,3 +20,7 @@ status = "consolidated"
 into = "SigmaOS-init"
 date = "2026-12-07"
 note = "Generated scaffold stub; working implementation already exists in SigmaOS-init. Repo archived (reversible via unarchive)."
+
+[swap]
+category = "init"
+variant = "SigmaOS-system"
