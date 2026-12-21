@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-system
 - **Description:** Base system orchestration, process supervision, and resource management
-- **Implementation:** Rust crate — 2 source file(s), ~260 LOC
+- **Implementation:** Rust — 3 source file(s), ~270 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs(wiki): replace invented-API template with honest component summary (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
