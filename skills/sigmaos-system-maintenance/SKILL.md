@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-system` code, tests, manifests, or do
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** cargo test --release green in CI
+- **Next Milestone:** Continue monolith module extraction into dedicated component repos
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ ee7cf37; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
