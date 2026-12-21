@@ -7,6 +7,12 @@
 - **Provides:** `component`
 - **Depends on:** `SigmaOS-kernel`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-init`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-init. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
