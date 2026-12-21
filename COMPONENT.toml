@@ -7,7 +7,7 @@ description = "Base system orchestration, process supervision, and resource mana
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-system"]
 depends_on = ["SigmaOS-kernel"]
 
 [maturity]
