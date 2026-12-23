@@ -1,7 +1,7 @@
 # SigmaOS-system
 
 - **Description:** Base system orchestration, process supervision, and resource management
-- **Language:** rust · **Maturity:** Implemented
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~260 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-system`
@@ -38,7 +38,7 @@ cargo run --release -- --help
 ## What's next
 
 - Declared next milestone: Continue monolith module extraction into dedicated component repos
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
