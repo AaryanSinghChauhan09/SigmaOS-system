@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-system` code, tests, manifests, or do
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 1 |
-| **Provides** | "init", "service-management" |
+| **Provides** | "sigmaos-system" |
 | **Depends on** | "SigmaOS-kernel" |
 
 ## 2. Current Status
