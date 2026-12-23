@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-system"
 tier = 1
-stability = "implemented"
+stability = "beta"
 language = "rust"
 description = "Base system orchestration, process supervision, and resource management"
 license = "GPL-3.0-or-later"
