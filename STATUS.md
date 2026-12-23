@@ -67,6 +67,15 @@ Architectural and reliability patterns inspired by mature open-source components
 2. Enforce per-service cgroups v2 resource limits, capability bounding sets, and structured journal logging.
 3. Add deterministic chaos/restart-backoff integration tests for crash loops and graceful shutdown timeouts.
 
+### 4.3 Debian-Track Readiness (Debian/Mint-style stability)
+
+This component provides base system orchestration on both tracks:
+
+1. **Service supervision parity** — on the Debian trixie edition the live image and installed systems run `systemd`; keep service-lifecycle semantics (`sd_notify`, cgroup v2 limits, socket activation) aligned with Debian `systemd` unit behavior so units written for one track work on the other.
+2. **Signed publish** — when packaged as a `.deb` via `SigmaOS-pkgs-deb`, ingestion into `trixie-sigmaos` requires the maintainer signing key (`SIGMAOS_DEB_SIGN_KEY` from CI secrets, never committed).
+3. **Installed-system verification** — exercise supervision paths inside the Debian live image (`debian-live-build.yml` QEMU boot) and the installer e2e (`debian-installer-e2e.yml`) before claiming Debian-track support.
+4. **Parity upkeep** — track Debian `systemd` stable releases; bump `COMPONENT.toml` `next_milestone` when a supervision gate flips.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
