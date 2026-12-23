@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-system
 - **Description:** Base system orchestration, process supervision, and resource management
 - **Implementation:** Rust — 3 source file(s), ~270 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Implemented
+- **Language:** rust · **Maturity:** Consolidated
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(status): add Debian-track readiness section (2026-12-23)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,11 +25,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Implemented`
+- **Declared maturity:** `Consolidated`
 - **Next milestone:** Continue monolith module extraction into dedicated component repos
 - **Test evidence:** cargo test --release green in CI
 - Declared next milestone: Continue monolith module extraction into dedicated component repos
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

@@ -80,11 +80,11 @@ This component provides base system orchestration on both tracks:
 
 ## What's next
 
-- **Declared maturity:** `Implemented`
+- **Declared maturity:** `Consolidated`
 - **Next milestone:** Continue monolith module extraction into dedicated component repos
 - **Test evidence:** cargo test --release green in CI
 - Declared next milestone: Continue monolith module extraction into dedicated component repos
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 <!-- sigmaos-whats-next:end -->
