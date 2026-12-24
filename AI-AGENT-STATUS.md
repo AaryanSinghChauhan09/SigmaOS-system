@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~270 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(status): add Debian-track readiness section (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): normalize invalid stability value to beta (2026-12-23)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
