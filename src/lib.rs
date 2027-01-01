@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-system — connector crate.
 //!
 //! All implementation modules have been extracted into dedicated
