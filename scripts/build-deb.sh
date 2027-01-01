@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Base system orchestration, process supervision, and resource management
- Base system orchestration, process supervision, and resource management
+ SigmaOS component: Base system orchestration, process supervision, and resource management
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
