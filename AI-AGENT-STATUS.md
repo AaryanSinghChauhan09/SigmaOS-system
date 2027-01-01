@@ -10,13 +10,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** Base system orchestration, process supervision, and resource management
 - **Implementation:** Rust — 3 source file(s), ~270 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
-- **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore(manifest): normalize invalid stability value to beta (2026-12-23)
-- **Working tree:** 2 uncommitted change(s)
+- **Tests:** `tests/` present · **CI workflows:** 2
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
-- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-system.git
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-system
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
